@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LATIN WAVE</title>
+<link rel="icon" type="image/png" href="images/favicon.png">
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #020617, #0f172a, #111827);
+    color: white;
+}
+
+header {
+    min-height: 75vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 60px 20px;
+    background:
+        linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.85)),
+        radial-gradient(circle at top, #f97316, transparent 35%),
+        radial-gradient(circle at bottom, #2563eb, transparent 35%);
+}
+
+.hero h1 {
+    font-size: 70px;
+    margin: 0;
+    background: linear-gradient(90deg, #facc15, #f97316, #ef4444);
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.hero p {
+    font-size: 24px;
+    color: #e5e7eb;
+    margin: 15px 0;
+}
+
+.hero .highlight {
+    color: #facc15;
+    font-weight: bold;
+}
+
+.hero-button {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 14px 25px;
+    background: #facc15;
+    color: #111827;
+    text-decoration: none;
+    border-radius: 40px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.hero-button:hover {
+    background: white;
+    transform: scale(1.08);
+}
+
+.section {
+    padding: 60px 30px;
+}
+
+.title {
+    text-align: center;
+    font-size: 40px;
+    color: #facc15;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    text-align: center;
+    max-width: 850px;
+    margin: 0 auto 35px auto;
+    color: #d1d5db;
+    line-height: 1.6;
+    font-size: 18px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: rgba(255,255,255,0.07);
+    border: 1px solid rgba(255,255,255,0.12);
+    border-radius: 22px;
+    padding: 18px;
+    transition: 0.3s;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.35);
+}
+
+.card:hover {
+    transform: translateY(-10px) scale(1.02);
+    background: rgba(255,255,255,0.13);
+}
+
+.card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 18px;
+    margin-bottom: 15px;
+}
+
+.rank {
+    display: inline-block;
+    background: #facc15;
+    color: #111827;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.card h3 {
+    font-size: 25px;
+    margin: 10px 0;
+}
+
+.vibe {
+    color: #9ca3af;
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.songs a {
+    display: block;
+    color: #facc15;
+    text-decoration: none;
+    margin: 8px 0;
+    padding: 9px 12px;
+    border-radius: 12px;
+    background: rgba(0,0,0,0.25);
+    transition: 0.3s;
+}
+
+.songs a:hover {
+    background: #facc15;
+    color: #111827;
+    transform: translateX(6px);
+}
+
+.battle {
+    background: linear-gradient(135deg, #7c2d12, #1e3a8a);
+    text-align: center;
+}
+
+.battle-box {
+    max-width: 900px;
+    margin: auto;
+    background: rgba(0,0,0,0.35);
+    padding: 35px;
+    border-radius: 25px;
+}
+
+.about {
+    background: rgba(255,255,255,0.05);
+}
+
+.about p {
+    text-align: center;
+    max-width: 850px;
+    margin: auto;
+    line-height: 1.8;
+    color: #e5e7eb;
+    font-size: 18px;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #020617;
+    color: #9ca3af;
+}
+
+@media (max-width: 600px) {
+    .hero h1 {
+        font-size: 48px;
+    }
+
+    .hero p {
+        font-size: 19px;
+    }
+
+    .title {
+        font-size: 32px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="hero">
+        <h1>LATIN WAVE</h1>
+        <p><span class="highlight">México 🇲🇽</span> vs <span class="highlight">Argentina 🇦🇷</span></p>
+        <p>Top artists from México and Argentina based on YouTube views — one website, one vibe.</p>
+        <a class="hero-button" href="#mexico">Explore the Wave</a>
+    </div>
+</header>
+
+<section class="section" id="mexico">
+<h2 class="title">🇲🇽 Mexico Top Artists on YouTube</h2>
+<p class="subtitle">These are some of the most listened-to Mexican artists on YouTube, bringing corridos, regional hits, and pure Mexican energy to the global wave.</p>
+
+<div class="grid">
+
+<div class="card">
+<img src="images/fuerza-regida.jpg" alt="Fuerza Regida">
+<span class="rank">#1</span>
+<h3>Fuerza Regida</h3>
+<p class="vibe">Regional Mexican / Corridos Tumbados</p>
+<div class="songs">
+<a href="https://www.youtube.com/watch?v=C-uICquhs04&list=RDC-uICquhs04&start_radio=1" target="_blank">Sigo Chambeando</a>
+<a href="https://www.youtube.com/watch?v=Oie--p6YqJo&list=RDOie--p6YqJo&start_radio=1" target="_blank">Bebe Dame</a>
+<a href="https://www.youtube.com/watch?v=DzTNN5Zzpok&list=RDDzTNN5Zzpok&start_radio=1" target="_blank">TQM</a>
+</div>
+</div>
+
+<div class="card">
+<img src="images/peso-pluma.jpg" alt="Peso Pluma">
+<span class="rank">#2</span>
+<h3>Peso Pluma</h3>
+<p class="vibe">Corridos Tumbados / Regional Mexican</p>
+<div class="songs">
+<a href="https://www.youtube.com/watch?v=lZiaYpD9ZrI&list=RDlZiaYpD9ZrI&start_radio=1" target="_blank">Ella Baila Sola</a>
+<a href="https://www.youtube.com/watch?v=3mchJ-EW9rM&list=RD3mchJ-EW9rM&start_radio=1" target="_blank">La Bebe (Remix)</a>
+<a href="https://www.youtube.com/watch?v=kJflWOiAc6I&list=RDkJflWOiAc6I&start_radio=1" target="_blank">PRC</a>
+</div>
+</div>
+
+<div class="card">
+<img src="images/junior-h.jpg" alt="Junior H">
+<span class="rank">#3</span>
+<h3>Junior H</h3>
+<p class="vibe">Sad Corridos / Regional Mexican</p>
+<div class="songs">
+<a href="https://www.youtube.com/watch?v=o_1yMIdKtEE&list=RDo_1yMIdKtEE&start_radio=1" target="_blank">Fin de Semana</a>
+<a href="https://www.youtube.com/watch?v=8xi_BO1T_Fc&list=RD8xi_BO1T_Fc&start_radio=1" target="_blank">No He Cambiado</a>
+<a href="https://www.youtube.com/watch?v=KW-KtaT2kJQ&list=RDKW-KtaT2kJQ&start_radio=1" target="_blank">Mente Positiva</a>
+</div>
+</div>
+
+<div class="card">
+<img src="images/natanael-cano.jpg" alt="Natanael Cano">
+<span class="rank">#4</span>
+<h3>Natanael Cano</h3>
+<p class="vibe">Corridos Tumbados / Trap Corridos</p>
+<div class="songs">
+<a href="https://www.youtube.com/watch?v=xh9ymx2bPjA&list=RDxh9ymx2bPjA&start_radio=1" target="_blank">Amor Tumbado</a>
+<a href="https://www.youtube.com/watch?v=kJflWOiAc6I&list=RDkJflWOiAc6I&start_radio=1" target="_blank">PRC</a>
+<a href="https://www.youtube.com/watch?v=kl1WXSOPOVc&list=RDkl1WXSOPOVc&start_radio=1" target="_blank">Porte Exuberante</a>
+</div>
+</div>
+
+<div class="card">
+<img src="images/tito-double-p.jpg" alt="Tito Double P">
+<span class="rank">#5</span>
+<h3>Tito Double P</h3>
+<p class="vibe">Corridos / Viral Regional Sound</p>
+<div class="songs">
+<a href="https://www.youtube.com/watch?v=MOt6-PXpwFQ&list=RDMOt6-PXpwFQ&start_radio=1" target="_blank">Gavilán II</a>
+<a href="https://www.youtube.com/watch?v=4cyRzNkpNQc&list=RD4cyRzNkpNQc&start_radio=1" target="_blank">La People II</a>
+<a href="https://www.youtube.com/watch?v=Hu7UdIsgEc8&list=RDHu7UdIsgEc8&start_radio=1" target="_blank">Dembow Bélico</a>
+</div>
+</div>
+
+<div class="card">
+<img src="images/luis-r-conriquez.jpg" alt="Luis R Conriquez">
+<span class="rank">#6</span>
+<h3>Luis R Conriquez</h3>
+<p class="vibe">Corridos Bélicos / Regional Mexican</p>
+<div class="songs">
+<a href="https://www.youtube.com/watch?v=-V-sywKOCwQ&list=RD-V-sywKOCwQ&start_radio=1" target="_blank">Si No Quieres No</a>
+<a href="https://www.youtube.com/watch?v=SYge51MI5LU&list=RDSYge51MI5LU&start_radio=1" target="_blank">El Búho</a>
+<a href="https://www.youtube.com/watch?v=Mmrl-pZECX4&list=RDMmrl-pZECX4&start_radio=1" target="_blank">JGL</a>
+</div>
+</div>
+
+<div class="card">
+<img src="images/gabito-ballesteros.jpg" alt="Gabito Ballesteros">
+<span class="rank">#7</span>
+<h3>Gabito Ballesteros</h3>
+<p class="vibe">Regional Mexican / New Wave</p>
+<div class="songs">
+<a href="https://www.youtube.com/watch?v=DWRj2BB8YHs&list=RDDWRj2BB8YHs&start_radio=1" target="_blank">AMG</a>
+<a href="https://www.youtube.com/watch?v=3Wnso2A4PZE&list=RD3Wnso2A4PZE&start_radio=1" target="_blank">Lady Gaga</a>
+<a href="https://www.youtube.com/watch?v=9KMx5LJniPM&list=RD9KMx5LJniPM&start_radio=1" target="_blank">El Tsurito</a>
+</div>
+</div>
+
+<div class="card">
+<img src="images/grupo-firme.jpg" alt="Grupo Firme">
+<span class="rank">#8</span>
+<h3>Grupo Firme</h3>
+<p class="vibe">Regional Mexican / Banda</p>
+<div class="songs">
+<a href="https://www.youtube.com/watch?v=g2BzGJnNvEw&list=RDg2BzGJnNvEw&start_radio=1" target="_blank">Ya Supérame</a>
+<a href="https://www.youtube.com/watch?v=7MacBC8cLjg&list=RD7MacBC8cLjg&start_radio=1" target="_blank">El Tóxico</a>
+<a href="https://www.youtube.com/watch?v=48YRN33AxYY&list=RD48YRN33AxYY&start_radio=1" target="_blank">En Tu Perra Vida</a>
+</div>
+</div>
+
+<div class="card">
+<img src="images/christian-nodal.jpg" alt="Christian Nodal">
+<span class="rank">#9</span>
+<h3>Christian Nodal</h3>
+<p class="vibe">Regional Mexican / Mariacheño</p>
+<div class="songs">
+<a href="https://www.youtube.com/watch?v=ETLoTxVVvjM&list=RDETLoTxVVvjM&start_radio=1" target="_blank">Adiós Amor</a>
+<a href="https://www.youtube.com/watch?v=XegHMc35Bo8&list=RDXegHMc35Bo8&start_radio=1" target="_blank">Botella Tras Botella</a>
+<a href="https://www.youtube.com/watch?v=CnuoXtaX8q0&list=RDCnuoXtaX8q0&start_radio=1" target="_blank">No Te Contaron Mal</a>
+</div>
+</div>
+
+<div class="card">
+<img src="images/oscar-maydon.jpg" alt="Oscar Maydon">
+<span class="rank">#10</span>
+<h3>Oscar Maydon</h3>
+<p class="vibe">Corridos Tumbados / Regional</p>
+<div class="songs">
+<a href="https://www.youtube.com/watch?v=o_1yMIdKtEE&list=RDo_1yMIdKtEE&start_radio=1" target="_blank">Fin de Semana</a>
+<a href="https://www.youtube.com/watch?v=fPyAklAUknM&list=RDfPyAklAUknM&start_radio=1" target="_blank">Madonna</a>
+<a href="https://www.youtube.com/watch?v=erBLFeAjH8w&list=RDerBLFeAjH8w&start_radio=1" target="_blank">Rompe la Dompe</a>
+</div>
+</div>
+
+</div>
+</section>
+
+<section class="section" id="argentina">
+<h2 class="title">🇦🇷 Argentina Top Artists on YouTube</h2>
+<p class="subtitle">These are some of the most listened-to Argentinian artists on YouTube, mixing trap, pop, freestyle, and urban sounds with global energy.</p>
+
+<div class="grid">
+
+<div class="card">
+<img src="images/bizarrap.jpg" alt="Bizarrap">
+<span class="rank">#1</span>
+<h3>Bizarrap</h3>
+<p class="vibe">Producer / Music Sessions</p>
+<div class="songs">
+<a href="https://www.youtube.com/watch?v=A_g3lMcWVy0&list=RDA_g3lMcWVy0&start_radio=1" target="_blank">Quevedo: Bzrp Music Sessions, Vol. 52</a>
+<a href="https://www.youtube.com/watch?v=0OkiUUU3Odw&list=RD0OkiUUU3Odw&start_radio=1" target="_blank">Nathy Peluso: Bzrp Music Sessions, Vol. 36</a>
+<a href="https://www.youtube.com/watch?v=gW165h1-AZE&list=RDgW165h1-AZE&start_radio=1" target="_blank">Nicki Nicole: Bzrp Music Sessions, Vol. 13</a>
+</div>
+</div>
+
+<div class="card">
+<img src="images/duki.jpg" alt="Duki">
+<span class="rank">#2</span>
+<h3>Duki</h3>
+<p class="vibe">Trap Argentino</p>
+<div class="songs">
+<a href="https://www.youtube.com/watch?v=FRthkpJ_NFo&list=RDFRthkpJ_NFo&start_radio=1" target="_blank">Goteo</a>
+<a href="https://www.youtube.com/watch?v=W0yp3rSfx3I&list=RDW0yp3rSfx3I&start_radio=1" target="_blank">She Don’t Give a FO</a>
+<a href="https://www.youtube.com/watch?v=5bdIRS9-Dh8&list=RD5bdIRS9-Dh8&start_radio=1" target="_blank">Tumbando el Club (Remix)</a>
+</div>
+</div>
+
+<div class="card">
+<img src="images/maria-becerra.jpg" alt="Maria Becerra">
+<span class="rank">#3</span>
+<h3>Maria Becerra</h3>
+<p class="vibe">Pop Urbano / Latin Pop</p>
+<div class="songs">
+<a href="https://www.youtube.com/watch?v=mmRBXjVENDQ&list=RDmmRBXjVENDQ&start_radio=1" target="_blank">Miénteme</a>
+<a href="https://www.youtube.com/watch?v=H0Gk2wGNtIk&list=RDH0Gk2wGNtIk&start_radio=1" target="_blank">Automático</a>
+<a href="https://www.youtube.com/watch?v=zisuhZqTeH4&list=RDzisuhZqTeH4&start_radio=1" target="_blank">Qué Más Pues?</a>
+</div>
+</div>
+
+<div class="card">
+<img src="images/milo-j.jpg" alt="Milo J">
+<span class="rank">#4</span>
+<h3>Milo J</h3>
+<p class="vibe">Urban / Emotional Trap</p>
+<div class="songs">
+<a href="https://www.youtube.com/watch?v=9AEpbNi88F0&list=RD9AEpbNi88F0&start_radio=1" target="_blank">Milagrosa</a>
+<a href="https://www.youtube.com/watch?v=aBSkvI0CkgU&list=RDaBSkvI0CkgU&start_radio=1" target="_blank">Rara Vez</a>
+<a href="https://www.youtube.com/watch?v=XsSpBZXW538&list=RDXsSpBZXW538&start_radio=1" target="_blank">Dispara</a>
+</div>
+</div>
+
+<div class="card">
+<img src="images/nicki-nicole.jpg" alt="Nicki Nicole">
+<span class="rank">#5</span>
+<h3>Nicki Nicole</h3>
+<p class="vibe">Rap / Pop Urbano</p>
+<div class="songs">
+<a href="https://www.youtube.com/watch?v=NUteQQCMa_k&list=RDNUteQQCMa_k&start_radio=1" target="_blank">Mamichula</a>
+<a href="https://www.youtube.com/watch?v=kh1sF-sbkbw&list=RDkh1sF-sbkbw&start_radio=1" target="_blank">Colocao</a>
+<a href="https://www.youtube.com/watch?v=2u4wdfTPyks&list=RD2u4wdfTPyks&start_radio=1" target="_blank">Ojos Verdes</a>
+</div>
+</div>
+
+<div class="card">
+<img src="images/tiago-pzk.jpg" alt="Tiago PZK">
+<span class="rank">#6</span>
+<h3>Tiago PZK</h3>
+<p class="vibe">Urban / Pop</p>
+<div class="songs">
+<a href="https://www.youtube.com/watch?v=dQlihE2-HLM&list=RDdQlihE2-HLM&start_radio=1" target="_blank">Además de Mí (Remix)</a>
+<a href="https://www.youtube.com/watch?v=sidPTvbTv9o&list=RDsidPTvbTv9o&start_radio=1" target="_blank">Entre Nosotros (Remix)</a>
+<a href="https://www.youtube.com/watch?v=IXBtBsK6Fmo&list=RDIXBtBsK6Fmo&start_radio=1" target="_blank">Salimo de Noche</a>
+</div>
+</div>
+
+<div class="card">
+<img src="images/paulo-londra.jpg" alt="Paulo Londra">
+<span class="rank">#7</span>
+<h3>Paulo Londra</h3>
+<p class="vibe">Urban Pop / Rap</p>
+<div class="songs">
+<a href="https://www.youtube.com/watch?v=aSjflT_J0Xo&list=RDaSjflT_J0Xo&start_radio=1" target="_blank">Adán y Eva</a>
+<a href="https://www.youtube.com/watch?v=NPpELzyP4rw&list=RDNPpELzyP4rw&start_radio=1" target="_blank">Tal Vez</a>
+<a href="https://www.youtube.com/watch?v=bX3S-_jUauc&list=RDbX3S-_jUauc&start_radio=1" target="_blank">Nena Maldición</a>
+</div>
+</div>
+
+<div class="card">
+<img src="images/lit-killah.jpg" alt="Lit Killah">
+<span class="rank">#8</span>
+<h3>Lit Killah</h3>
+<p class="vibe">Rap / Freestyle / Urbano</p>
+<div class="songs">
+<a href="https://www.youtube.com/watch?v=OQviyPnOPvA&list=RDOQviyPnOPvA&start_radio=1" target="_blank">Apaga el Celular</a>
+<a href="https://www.youtube.com/watch?v=qyc07COpZDQ&list=RDqyc07COpZDQ&start_radio=1" target="_blank">La Trampa es Ley</a>
+<a href="https://www.youtube.com/watch?v=YWdcQfjdzBc&list=RDYWdcQfjdzBc&start_radio=1" target="_blank">Flexin</a>
+</div>
+</div>
+
+<div class="card">
+<img src="images/fmk.jpg" alt="FMK">
+<span class="rank">#9</span>
+<h3>FMK</h3>
+<p class="vibe">Urban / Romantic Trap</p>
+<div class="songs">
+<a href="https://www.youtube.com/watch?v=Z_jiT_8NOgg&list=RDZ_jiT_8NOgg&start_radio=1" target="_blank">Tranquila</a>
+<a href="https://www.youtube.com/watch?v=W0PpynS8Hhk&list=RDW0PpynS8Hhk&start_radio=1" target="_blank">Tu Nombre</a>
+<a href="https://www.youtube.com/watch?v=ArmPV6GH3S0&list=RDArmPV6GH3S0&start_radio=1" target="_blank">Princesa</a>
+</div>
+</div>
+
+<div class="card">
+<img src="images/rusherking.jpg" alt="Rusherking">
+<span class="rank">#10</span>
+<h3>Rusherking</h3>
+<p class="vibe">Urban Pop / Romantic</p>
+<div class="songs">
+<a href="https://www.youtube.com/watch?v=dQlihE2-HLM&list=RDdQlihE2-HLM&start_radio=1" target="_blank">Además de Mí (Remix)</a>
+<a href="https://www.youtube.com/watch?v=0eKmO2U-HyE&list=RD0eKmO2U-HyE&start_radio=1" target="_blank">Perfecta</a>
+<a href="https://www.youtube.com/watch?v=G-jKlhaA1_k&list=RDG-jKlhaA1_k&start_radio=1" target="_blank">Bandido</a>
+</div>
+</div>
+
+</div>
+</section>
+
+<section class="section battle">
+<div class="battle-box">
+<h2 class="title">⚡ Pick Your Vibe</h2>
+<p class="subtitle">
+Are you feeling the Mexican corridos wave or the Argentinian urban trap energy?
+This is not just music — it is culture, style, identity, and attitude.
+</p>
+</div>
+</section>
+
+<section class="section about">
+<h2 class="title">🔥 About Latin Wave</h2>
+<p>
+Latin Wave is a Spanglish music experience created to highlight some of the most listened-to artists from Mexico and Argentina on YouTube.
+It brings together artists, images, songs, and culture in one visual space.
+This project celebrates how Latin music connects people through rhythm, emotion, identity, and global vibes.
+<br><br>
+Made by Juan Sánchez.
+</p>
+</section>
+
+<footer>
+<p>LATIN WAVE © 2026 | YouTube Wave 🇲🇽 x 🇦🇷</p>
+</footer>
+
+</body>
+</html>
